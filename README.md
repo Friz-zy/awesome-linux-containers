@@ -286,6 +286,8 @@ gVisor is a user-space kernel, written in Go, that implements a substantial port
 A tool to help forensicate offline docker acquisitions.
 * [oci-seccomp-bpf-hook](https://github.com/containers/oci-seccomp-bpf-hook)  
 OCI hook to trace syscalls and generate a seccomp profile.
+* [Docker Hub Container Registry MCP](https://github.com/theluckystrike/docker-hub-container-registry-mcp)  
+Open-source Model Context Protocol server for inspecting Docker Hub container metadata, tags, multi-arch digests, and official images without an API key.
 
 ### Links
 * [CIS Security Benchmarks](https://benchmarks.cisecurity.org/about/)
